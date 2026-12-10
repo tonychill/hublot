@@ -1,0 +1,14 @@
+- who are the key players portfolio management company such as a hedge fund? 
+- who are the best fund managers in the world? 
+- what are the elements of a greate investment strategy? 
+- what does the team of a hedge fund look like? 
+- what does the team of a vc firm looks like? 
+- Dan wayne's letter on china. 
+- creatae a certified financial planner agent (check the finra docs and test questions)
+- get data from 'the economist' when creating the economic agents; cheif economist
+- need to collect signals via data from companies such as vanguard, linkedin, government agencies. 
+- run economic and strading simulations (e.g. mirofish)
+- time series ai? 
+- tracking the trades of specific investors and politicians are good signals too
+- dig into companies such as goldman sachs and understand how their moves may affect the market or signal it 
+- create a market context graph with entities, relationships, and signals. it would be good to see exactly how the properties of one or more entities affect others. for instance, find companies in the graph that have a price movement of more than x% within a time frame and then get the signals that happened during that time then map out the relationships between the companies and the signals as well as other cocompanies. we can then find trends. 
